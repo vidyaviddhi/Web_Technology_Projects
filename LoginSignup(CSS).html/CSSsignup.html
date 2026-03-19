@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        background: fixed;
+      }
+      header,
+      footer {
+        background-color: rgb(148, 20, 120);
+        color: white;
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+        font-family: "Courier New", Courier, monospace;
+      }
+      .container {
+        width: 850px;
+        height: 600px;
+        margin: 70px auto;
+        box-shadow: 0px 0px 10px rgb(9, 184, 117);
+        border-radius: 10px;
+        padding: 30px;
+        text-align: center;
+        background-color: rgb(203, 227, 180);
+      }
+      input {
+        border-radius: 10px;
+        margin-top: 10px;
+        font-size: medium;
+        padding: 3px;
+      }
+      label {
+        font-size: large;
+        font-family: "Courier New", Courier, monospace;
+        padding: 2px;
+      }
+
+      button {
+        width: 90px;
+        height: 40px;
+        border-radius: 20px;
+        background-color: rgb(92, 202, 233);
+      }
+
+      button:hover {
+        background-color: rgb(105, 219, 130);
+        color: black;
+      }
+      a,
+      pre {
+        text-decoration: none;
+        font-size: medium;
+        font-family: "Courier New", Courier, monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>SignUp Page</h1>
+    </header>
+    <main>
+      <form>
+        <div class="container">
+          <label><b>First name:</b></label>
+          <input type="text" name="First name" required />
+          <label><b>Last Name:</b></label>
+          <input type="text" name="last name" required /><br /><br />
+          <label><b>Email:</b></label>
+          <input type="email" name="email" required />
+          <label><b>DOB:</b></label>
+          <input type="date" name="DOB" required /><br /><br />
+          <label><b>Gender:</b></label>
+          <input type="radio" value="male" name="Gender" />male
+          <input type="radio" value="female" name="Gender" />female <br /><br />
+          <label><b>Phone No:</b></label>
+          <input type="number" value="number" required />
+          <label><b>City:</b></label>
+          <select name="City">
+            <option value="Bangalore">Bangalore</option>
+            <option value="Mysore">Mysore</option>
+            <option value="Mangalore">Mangalore</option></select
+          ><br /><br />
+          <label><b>State:</b></label>
+          <select name="State">
+            <option value="Karnataka">Karnataka</option>
+            <option value="Tamil Nadu">Tamil Nadu</option>
+            <option value=" Kerala">Kerala</option>
+          </select>
+          <label><b>Pin Code:</b></label>
+          <input type="number" value="number" required /> <br /><br />
+          <label><b>Address:</b></label>
+          <textarea cols="25" rows="2"></textarea> <br /><br />
+          <label><b>Password:</b></label>
+          <input type="password" name="password" required /> <br /><br />
+
+          <p>
+            <input type="checkbox" name="checkbox" />Accept Terms and Conditions
+          </p>
+          <br /><br />
+          <button>SignUp</button><br /><br />
+          <p>
+            <b>
+              Already have a account
+              <a href="CSSlogin.html"><u>Click here</u></a> for login
+            </b>
+          </p>
+        </div>
+      </form>
+    </main>
+    <footer>
+      <h1>&copy; copy right 2026</h1>
+    </footer>
+  </body>
+</html>
