@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Website</title>
+    <style>
+
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #ff6f6f;
+}
+
+.navbar {
+    display: flex;
+   gap : 30px;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    font-style: normal;
+    font-family: sans-serif;
+}
+.nav-links li:first-child{
+    margin-left: 150px;
+   
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    letter-spacing: 2px;
+     transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: white;
+    transform: scale(1.1);
+}
+
+.menu-icon {
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    min-height: 90vh;
+}
+
+.hero-text {
+    flex: 1;
+    padding: 80px;
+    background: linear-gradient(to right, #fff1b8, #ffd6d6);
+}
+
+.hero-text h1 {
+    font-size: 50px;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+}
+
+.hero-text p {
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.hero-text button {
+    background-color: #ff6f6f;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-text button {
+    background-color: #ff6f6f;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-text button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease, filter 0.6s ease;
+}
+.hero-image img:hover {
+    transform: scale(1.05);     /* zoom effect */
+    filter: brightness(1.1);   /* slight glow */
+}
+
+.gallery-section {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding: 80px;
+    background: linear-gradient(to right, #FFF1B8, #FFD6E7, #FFB6E6);
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 300px);
+    grid-gap: 20px;
+}
+
+.image-grid img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.image-grid img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.image-grid img:nth-child(2) {
+    grid-row: span 2;   /* tall middle image */
+    height: 460px;
+}
+
+.content-box {
+    background-color: #ff7b7b;
+    width: 500px;      /* rectangle width */
+    height: 260px;     /* rectangle height */
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  transition: transform 0.4s ease;
+}
+.content-box:hover {
+    transform: translateX(10px);
+}
+
+.content-box h5 {
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    font-style: normal;
+    font-weight: lighter;
+}
+
+.content-box h1 {
+    font-size: 36px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+.click-wrap {
+    
+    display: flex;
+    align-items: center;
+    gap: 10px;   /* space between text and arrow */
+    transition: transform 0.3s ease;
+}
+
+.click-wrap:hover {
+    transform: translateX(8px);
+}
+.click-link {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+
+.arrow-icon {
+    width: 30px;
+    height: 25px;
+}
+
+
+
+
+
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Order</a></li>
+            <li><a href="#">Food</a></li>
+            <li><a href="#">Restaurant</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+        <div class="menu-icon">&#9776;</div>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <article class="hero-text">
+            <h1>Lorem Ipsum</h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium libero minus labore, quasi veniam sequi neque cum deserunt minima! Quis fuga sit quo! Temporibus cum, quaerat omnis sit expedita velit praesentium sed commodi repudiandae aliquid perspiciatis? Porro, natus voluptas consectetur deserunt, sed libero, laudantium eos deleniti beatae nostrum officia eius.
+            </p>
+            <button>Click Me</button>
+        </article>
+
+        <figure class="hero-image">
+            <img src="pexels-robin-stickel-70497.jpg" alt="Burger and fries">
+        </figure>
+        <div>
+    </section>
+    <section class="gallery-section">
+    <div class="image-grid">
+        <img src="pexels-rachel-claire-6752433.jpg" alt="Restaurant night view">
+        <img src="pexels-mister-mister-3434523.jpg" alt="Food table">
+        <img src="pexels-eva-bronzini-6141651.jpg" alt="Cafe street">
+    </div>
+
+    <article class="content-box">
+        <h5>LOREM IPSUM</h5>
+        <h1>LOREM IPSUM<br>SET ADEMIR</h1>
+       <div class="click-wrap">
+    <a href="#" class="click-link">Click</a>
+    <img src="icons8-arrow-30.png" alt="" class="arrow-icon">
+</div>
+
+    </article>
+    
+</section>
+
+</main>
+
+</body>
+</html>
