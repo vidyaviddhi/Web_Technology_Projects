@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .bms-logo {
+  width: auto;
+  height: 30 px;
+}
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .navbar {
+        width: 100%;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: white;
+        padding-left: 90px;
+        padding-right: 90px;
+
+        border-bottom: 1px solid #eee;
+      }
+
+      .left {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .logo img {
+        height: 45px;
+        width: auto;
+      }
+
+    
+      .searchbar input {
+        width: 420px;
+        height: 38px;
+        padding: 10 15px;
+        padding-left: 10px;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        outline: none;
+        font-size: 14px;
+      }
+
+      .searchbar input::placeholder {
+        color: #888;
+      }
+
+     
+      .right {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      select {
+        border: none;
+        outline: none;
+        font-size: 14px;
+        cursor: pointer;
+        background: transparent;
+      }
+
+      .signin button {
+        background-color: #f84464;
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 14px;
+      }
+
+      .signin button a {
+        text-decoration: none;
+        color: white;
+      }
+
+      .menu {
+        font-size: 22px;
+        cursor: pointer;
+      }
+      .navbar1 {
+        width: 100%;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: rgb(224, 220, 220);
+        padding-left: 90px;
+        padding-right: 90px;
+
+        border: 1px solid #eee;
+      }
+      .left1 a {
+        align-items: center;
+        gap: 20px;
+        font-size: smaller;
+        text-decoration: none;
+        color: rgb(69, 68, 68);
+        padding-right: 10px;
+      }
+      .right1 a {
+        align-items: center;
+        gap: 20px;
+        font-size: smaller;
+        text-decoration: none;
+        color: rgb(57, 55, 55);
+        padding-right: 10px;
+      }
+      .scroll1 {
+        width: 100%;
+        height: 250px;
+        display: flex;
+        align-items: center;
+        margin: 1px auto;
+        background-color: white;
+
+        border: 1px solid #eee;
+      }
+      .scroll1 img {
+        height: 250px;
+        width: 900px;
+      }
+      .one {
+        margin-top: 10px;
+        margin: 10px 10px;
+        font-size: 20px;
+
+        padding-left: 30px;
+      }
+      .RM {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        justify-content: space-evenly;
+        margin-left: 0px;
+      }
+      .child {
+        width: 120px;
+
+        padding: 15px;
+        display: flex;
+        flex-direction: column; 
+
+        text-align: left;
+      }
+      .child img {
+        height: 270px;
+        width: 160px;
+        object-fit: cover;
+        border-radius: 8px;
+        padding-bottom: 12px;
+      }
+      .child pre{
+        font-size: 12px;
+        font-weight: bold;
+        text-align: left;
+        padding-bottom: 8px;
+      }
+
+      .child p {
+        font-size: 11px;
+        color: gray;
+      }
+      .btn-img{
+        width: 90%;
+  height: 100px;
+  margin-left: 90px;
+  background-image: url(https://assets-in.bmscdn.com/discovery-catalog/collections/tr:w-1440,h-120/stream-leadin-web-collection-202210241242.png) ;
+  background-size: cover;
+  background-position: center;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+      }
+      .child1 {
+        width: 120px;
+
+        padding: 15px;
+        display: flex;
+        flex-direction: column; 
+
+        text-align: left;
+      }
+      .child1 img {
+        height: 185px;
+        width: 165px;
+        object-fit: cover;
+        border-radius: 19px;
+        padding-bottom: 12px;
+      }
+      
+.brand {
+  width: 100%;
+  background-color: #2B3148;
+  padding: 24px 48px;   
+  color: white;
+}
+.icon {
+  background: #f84464;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+
+.first {
+  display: flex;
+  align-items: center;
+  gap: 12px;           
+}
+
+.first h3 {
+  font-size: 18px;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.first p {
+  font-size: 13px;
+  color: #c7c7c7;
+  margin: 2px 0 0 0;   
+}
+
+
+.second {
+  margin-top: 24px;   
+}
+
+.second h3 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.second p {
+  font-size: 13px;
+  color: #c7c7c7;
+  margin-top: 4px;
+}
+
+
+.parent {
+  display: flex;
+  gap: 18px;           
+  margin-top: 18px;
+  justify-content: flex-start; 
+}
+
+
+.child2 {
+  width: 160px;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.child2 img {
+  width: 160px;
+  height: 230px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+
+.child2 h3 {
+  font-size: 14px;
+  margin: 6px 0 2px 0; 
+}
+
+
+.child2 p {
+  font-size: 12px;
+  color: #c7c7c7;
+  margin: 0;
+}
+.Trending {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0 60px 40px;
+  background: #f5f6f8;
+}
+
+.Trending button {
+  background: white;
+  border: none;
+  width: 220px;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+}
+
+.Trending h6 {
+  color: #f84464;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.Trending p {
+  color: #666;
+  font-size: 13px;
+}
+
+
+.footer {
+  background: #333;
+  color: white;
+}
+
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background: #2f2f2f;
+}
+
+.footer-top p {
+  font-size: 14px;
+  color: #ddd;
+  max-width: 70%;
+}
+
+.contact-btn {
+  background: #f84464;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.footer-links {
+  padding: 30px 60px;
+  background: #3a3a3a;
+}
+
+.footer-links h6 {
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: #aaa;
+}
+
+.footer-links p {
+  font-size: 13px;
+  color: #bbb;
+  line-height: 1.6;
+}
+
+/* Movie cards hover effect */
+.child img,
+.child1 img,
+.child2 img {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.child img:hover,
+.child1 img:hover,
+.child2 img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Trending buttons hover */
+.Trending button {
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.Trending button:hover {
+  transform: translateY(-5px);
+  background: #fff5f7;
+}
+
+/* Sign in button animation */
+.signin button {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.signin button:hover {
+  transform: scale(1.1);
+  background-color: #e73353;
+}
+
+/* Navbar links animation */
+.left1 a,
+.right1 a {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.left1 a:hover,
+.right1 a:hover {
+  color: #f84464;
+  transform: translateY(-2px);
+}
+
+/* Premiere section cards */
+.child2 {
+  transition: transform 0.3s ease;
+}
+
+.child2:hover {
+  transform: scale(1.06);
+}
+
+/* Banner button zoom */
+.btn-img {
+  transition: transform 0.4s ease;
+}
+
+.btn-img:hover {
+  transform: scale(1.03);
+}
+
+/* Logo subtle animation */
+.bms-logo {
+  transition: transform 0.4s ease;
+}
+
+.bms-logo:hover {
+  transform: rotate(-2deg) scale(1.05);
+}
+
+      
+    </style>
+  </head>
+
+  <body>
+    <div class="navbar">
+      
+      <div class="left">
+        <div class="logo">
+          <img src="data:image/png;base64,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" alt="logo"  class="bms-logo">
+        </div>
+
+        <div class="searchbar">
+          <input
+            type="text"
+            placeholder="Search for Movies, Events, Plays, Sports and Activities"
+          />
+        </div>
+      </div>
+
+     
+      <div class="right">
+        <select>
+          <option>Bengaluru</option>
+          <option>Vijayanagar</option>
+          <option>Majestic</option>
+          <option>Jalahalli</option>
+          <option>Laggere</option>
+        </select>
+
+        <div class="signin">
+          <button><a href="Login.html">Sign in</a></button>
+        </div>
+
+        <div class="menu">☰</div>
+      </div>
+    </div>
+    <div class="navbar1">
+      <div class="left1">
+        <a href="#">Movies</a>
+        <a href="#">Stream</a>
+        <a href="#">Events</a>
+        <a href="#">Plays</a>
+        <a href="#">Sports</a>
+        <a href="#">Activities</a>
+      </div>
+      <div class="right1">
+        <a href="#">List Your shows</a>
+        <a href="#">Corporets</a>
+        <a href="#">Offers</a>
+        <a href="#">GiftCards</a>
+      </div>
+    </div>
+    <div class="scroll1">
+      <marquee behavior="scroll " direction="right" scrollamount="20">
+        <img src="https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-linkin-park-from-zero-world-tour-2026-0-2026-1-15-t-15-57-10.jpg" alt="slide1" />
+        <img src="https://assets-in-gm.bmscdn.com/promotions/cms/creatives/1768297113615_1240x300.jpeg" alt="slide2" />
+        <img src="https://assets-in-gm.bmscdn.com/promotions/cms/creatives/1768556224769_webbbb16.jpeg" alt="slide3" />
+        <img src="https://assets-in-gm.bmscdn.com/promotions/cms/creatives/1768554429929_webbanner.jpg" alt="slide4" />
+        <img src="https://assets-in-gm.bmscdn.com/promotions/cms/creatives/1768554995627_bengaluru.jpg" alt="slide5" />
+      </marquee>
+    </div>
+    <h3 class="one">Recommended Movies</h3>
+    <div class="RM">
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-NS4zLzEwICAxNjArIFZvdGVz,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end:l-text,ie-UFJPTU9URUQ%3D,co-FFFFFF,bg-DC354B,ff-Roboto,fs-20,lx-N16,ly-12,lfo-top_right,pa-12_14_12_14,r-6,l-end/et00473816-aejfkcyczw-portrait.jpg" alt="movie1" />
+        <pre>Happy Patel :
+Khatarnak Jasoos</pre>
+        <p>Action/Comedy/Romantic</p>
+      </div>
+
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-OS4zLzEwICA1MjBLKyBWb3Rlcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00452447-aftsuxaepg-portrait.jpg" alt="movie2" />
+        <pre>Dhurandhar</pre>
+        <p>Action/Thriller</p>
+      </div>
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/vaa-vaathiyaar-et00421891-1732873186.jpg" alt="movie3" />
+        <pre>Vaa Vaathiyaar<pre>
+        <p>Action/Comedy</p>
+      </div>
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-Ny43LzEwICAzNC4ySysgVm90ZXM%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00431398-kptrdzrzkk-portrait.jpg" alt="movie4" />
+        <pre>Parashakthi</pre>
+        <p>Action/Drama/period/political</p>
+      </div>
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-OC8xMCAgMTI1SysgVm90ZXM%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00407893-laewutgepc-portrait.jpg" alt="movie5" />
+        <pre>Avatar : Fir and Ash </pre>
+        <p>Action/Adventure/Sci-Fi/Fantasy</p>
+      </div>
+    </div>
+    
+      <button class="btn-img"></button>
+    
+      <h3 class="one">The Best Of Live Events</h3>
+    <div class="RM">
+      <div class="child1">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/collections/tr:w-800,h-800:l-text,ie-MjEwKyBFdmVudHM%3D,co-FFFFFF,ff-Roboto,fs-64,lx-48,ly-320,tg-b,pa-8_0_0_0,l-end:w-300/comedy-shows-collection-202211140440.png" alt="movie1" />
+        
+      </div>
+
+      <div class="child1">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/collections/tr:w-800,h-800:l-text,ie-MTArIEV2ZW50cw%3D%3D,co-FFFFFF,ff-Roboto,fs-64,lx-48,ly-320,tg-b,pa-8_0_0_0,l-end:w-300/amusement-parks-banner-desktop-collection-202503251132.png" alt="movie1" />
+       
+      </div>
+      <div class="child1">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/collections/tr:w-800,h-800:l-text,ie-NzArIEV2ZW50cw%3D%3D,co-FFFFFF,ff-Roboto,fs-64,lx-48,ly-320,tg-b,pa-8_0_0_0,l-end:w-300/theatre-shows-collection-202211140440.png" alt="movie1" />
+       
+      </div>
+      <div class="child1">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/collections/tr:w-1440,h-1440:w-600/icc-top-live-events-collection-202512040235.png" alt="movie1" />
+        
+      </div>
+      <div class="child1">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/collections/tr:w-800,h-800:l-text,ie-MTArIEV2ZW50cw%3D%3D,co-FFFFFF,ff-Roboto,fs-64,lx-48,ly-320,tg-b,pa-8_0_0_0,l-end:w-300/kids-banner-desktop-collection-202503251132.png" alt="movie1" />
+        
+      </div>
+    </div>
+    <div class="brand">
+      <div class="first">
+         <div class="icon">▶</div>
+      <h3>PREMIERE</h3><br>
+<p>Watch new Movies at home,every friday 
+      </p></div>
+<div class="second">
+      <h3>PREMIERE</h3><br>
+      <p>Brand new releases Every Friday</p></div>
+<div class="parent">
+      <div class="child2">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:l-image,i-discovery-catalog@@icons@@bms_premiere_v1.png,t-false,lfo-bottom_left,l-end/et00440654-rwnzaqbmjh-portrait.jpg" alt="movie1" />
+        <h3>Five Nights at Freddy's 2
+        </h3>
+        <p>English</p>
+      </div>
+
+      <div class="child2">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:l-image,i-discovery-catalog@@icons@@bms_premiere_v1.png,t-false,lfo-bottom_left,l-end/et00458691-fwdsewmadn-portrait.jpg" alt="movie1" />
+        <h3>Wicked : For Good</h3>
+        <p>English</p>
+      </div>
+            <div class="child2">
+           <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:l-image,i-discovery-catalog@@icons@@bms_premiere_v1.png,t-false,lfo-bottom_left,l-end/et00475649-wldntedras-portrait.jpg" alt="">        
+<h3> The Blair With Project</h3>
+        <p>English</p>
+      </div>
+      
+       <div class="child2">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:l-image,i-discovery-catalog@@icons@@bms_premiere_v1.png,t-false,lfo-bottom_left,l-end/et00014187-yrbbbfqegj-portrait.jpg" alt="">
+        <h3>Now You See Me</h3>
+        <p>English</p>
+      </div>
+      <div class="child2">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:l-image,i-discovery-catalog@@icons@@bms_premiere_v1.png,t-false,lfo-bottom_left,l-end/et00479493-nnmarcvfhl-portrait.jpg" alt="movie1" />
+        <h3>Esprimi Un Desiderio</h3>
+        <p>Italian</p>
+      </div>
+      <div class="child2">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:l-image,i-discovery-catalog@@icons@@bms_premiere_v1.png,t-false,lfo-bottom_left,l-end/et00046488-bnvpxrrbwv-portrait.jpg" alt="movie1" />
+        <h3>Beyond Skyline</h3>
+        <p>English</p>
+      </div>
+      
+      </div>
+      </div>
+    </div>
+     <h3 class="one">Your Music Studio</h3>
+    <div class="RM">
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAxNyBKYW4%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end:l-text,ie-UFJPTU9URUQ%3D,co-FFFFFF,bg-DC354B,ff-Roboto,fs-20,lx-N16,ly-12,lfo-top_right,pa-12_14_12_14,r-6,l-end/et00474577-sqrunnbgja-portrait.jpg" alt="movie1" />
+        <pre>Linkin Park Tribute 
+Kishan Baalaji Collective</pre>
+        <p>The Golden Circle Brewery : Bengaluru</p>
+      </div>
+
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-RnJpLCAyMyBKYW4%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end:l-text,ie-UFJPTU9URUQ%3D,co-FFFFFF,bg-DC354B,ff-Roboto,fs-20,lx-N16,ly-12,lfo-top_right,pa-12_14_12_14,r-6,l-end/et00469594-swuxlpnutk-portrait.jpg" alt="movie1" />
+        <pre>Linkin Park: From Zero
+         World Tour 2026
+        </pre>
+        <p>Brigade Innovation Gardens: 
+         Muddenahalli,Bengaluru</p>
+      </div>
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U3VuLCAyNiBBcHI%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00480702-fxvkumvrsv-portrait.jpg" alt="movie1" />
+        <pre>Scorpions Coming Home 
+Live 2026-Bengaluru<pre>
+        <p>NICE Grounds: Bengaluru</p>
+      </div>
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAxNyBKYW4%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00479985-vmvvphjpmq-portrait.jpg" alt="movie1" />
+        <pre>Let's Jam-Musical</pre>
+        <p>White Lotus club: Bengaluru</p>
+      </div>
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAxNCBNYXI%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00480988-bwpsaxqnqj-portrait.jpg" alt="movie1" />
+        <pre>UN40:Music&Beyond 
+</pre>
+        <p>NICE Ground:Bengaluru</p>
+      </div>
+    </div>
+ <h3 class="one">Outdoor Events</h3>
+    <div class="RM">
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAxNyBKYW4%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end:l-text,ie-UFJPTU9URUQ%3D,co-FFFFFF,bg-DC354B,ff-Roboto,fs-20,lx-N16,ly-12,lfo-top_right,pa-12_14_12_14,r-6,l-end/et00474577-sqrunnbgja-portrait.jpg" alt="movie1" />
+        <pre>Linkin Park Tribute 
+Kishan Baalaji Collective</pre>
+        <p>The Golden Circle Brewery : Bengaluru</p>
+      </div>
+
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAxNCBGZWI%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00478606-caqkbtxlmq-portrait.jpg" alt="movie1" />
+        <pre>FAHEEM ABDULLAH Live
+IN BANGALORE
+        </pre>
+        <p>Bhartiya Mall of Bengaluru</p>
+      </div>
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U3VuLCAyNiBBcHI%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00480702-fxvkumvrsv-portrait.jpg" alt="movie1" />
+        <pre>Scorpions Coming Home 
+Live 2026-Bengaluru<pre>
+        <p>NICE Grounds: Bengaluru</p>
+      </div>
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAxNyBKYW4%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00474126-cmqxpgqgfz-portrait.jpg" alt="movie1" />
+        <pre>Gauhar</pre>
+        <p>White Lotus club: Bengaluru</p>
+      </div>
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAxNCBNYXI%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00480988-bwpsaxqnqj-portrait.jpg" alt="movie1" />
+        <pre>UN40:Music&Beyond 
+</pre>
+        <p>NICE Ground:Bengaluru</p>
+      </div>
+    </div>
+<h3 class="one">Explore Fun Activities</h3>
+    <div class="RM">
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAxNyBKYW4%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00479556-vgnqeefkrl-portrait.jpg" alt="movie1" />
+        <pre>REV N RAVE</pre>
+        <p>The Garden Area Resort : Bengaluru</p>
+      </div>
+
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-RnJpLCAxNiBKYW4gb253YXJkcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00374835-cpuqrbedaz-portrait.jpg" alt="movie1" />
+        <pre>Skandagiri
+        </pre>
+        <p>Meeting Point Gopalan Arcade: 
+           Bengaluru</p>
+        </p>
+      </div>
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-VGh1LCAxMiBGZWIgb253YXJkcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00481579-qtevlqhxff-portrait.jpg" alt="movie1" />
+        <pre>India International Coffee Festival<pre>
+        <p>Chamara Vajra : Bengaluru</p>
+      </div>
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-RnJpLCAxNiBKYW4gb253YXJkcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00389566-jujrtztwcy-portrait.jpg" alt="movie1" />
+        <pre>Makalidurga Sunrise Trek by Tripbae</pre>
+        <p>Meeting Point Gopalan Arcade:: Bengaluru</p>
+      </div>
+      <div class="child">
+        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAxNyBKYW4gb253YXJkcw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00088164-uxxuasfukp-portrait.jpg" alt="movie1" />
+        <pre>Indian Music Experience Museum 
+</pre>
+        <p>Indian Music Experience Museum:Bengaluru</p>
+      </div>
+    </div>
+<h3 class="one">Trending Searches Right Now</h3>
+ 
+<div class="Trending">
+  <button>
+    <h6>Dhurandhar</h6>
+    <p>Movies</p>
+  </button>
+
+  <button>
+    <h6>Jana Nayagan</h6>
+    <p>Movies</p>
+  </button>
+
+  <button>
+    <h6>Sarvam Maya</h6>
+    <p>Movies</p>
+  </button>
+
+  <button>
+    <h6>Avatar: Fire and Ash</h6>
+    <p>Movies</p>
+  </button>
+
+  <button>
+    <h6>Toxic: A Fairy Tale for Grown-ups</h6>
+    <p>Movies</p>
+  </button>
+
+  <button>
+    <h6>Happy Patel: Khatarnak Jasoos</h6>
+    <p>Movies</p>
+  </button>
+</div>
+
+
+<div class="footer">
+  <div class="footer-top">
+    <p>
+      List your Show Got a show, event, activity or a great experience?
+      Partner with us & get listed on BookMyShow
+    </p>
+    <button class="contact-btn">Contact today!</button>
+  </div>
+
+  <div class="footer-links">
+    <h6>MOVIES NOW SHOWING IN BENGALURU</h6>
+    <p>
+      Dhurandhar | Jana Nayagan | Sarvam Maya | Avatar: Fire and Ash |
+      Toxic: A Fairy Tale for Grown-ups | Happy Patel: Khatarnak Jasoos
+    </p>
+  </div>
+</div>
+
+  </body>
+</html>
