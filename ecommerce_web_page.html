@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-commerce Site</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" >
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"></script>
+    <style>
+         body{
+      margin: 0;
+      padding: 0;
+      font-family: cursive;
+    }
+        header,footer{
+    height: 70px;
+    width: 100%;
+    text-align: center;
+    background-color: rgb(236, 147, 236);
+    color: goldenrod;
+padding: 8px;
+  }
+          h1{
+    color: white;
+  }
+
+ .category-parent {
+  padding: 30px;
+}
+
+.category-parent h2 {
+  text-align: center;
+}
+
+/* Child Container */
+.product-parent {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Product Card (Child Div) */
+.product-child {
+  background: white;
+  width: 250px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(21, 19, 19, 0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+.product-child img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.price {
+  font-weight: bold;
+  color: green;
+}
+
+button {
+  background: black;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+}
+
+
+
+.price {
+  font-weight: bold;
+  color: green;
+}
+
+button {
+  background: black;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.cart-area {
+  display: flex;
+  justify-content: center;   /* center both */
+  align-items: center;
+  gap: 20px;                 /* equal space between button & icon */
+  margin-top: auto;
+}
+
+.add-cart:hover {
+  background: black;
+  background-color: rgb(236, 147, 236);
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.cart-icon {
+  font-size: 25px;
+}
+
+.men-title,.women-title,.electronics-title{
+  background-color: rgb(236, 147, 236); 
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Cart Page</h1>
+    </header>
+<div class="category-parent">
+  <h2 class = "men-title">Men's Category</h2>
+
+
+  <div class="product-parent">
+
+    
+  <div class="product-child">
+      <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTyyWX59cgGO4ZJsUHU8Xk975Xk9Cx8sHHs-24GGjNv_VCR94w4pifDaNzhD5zQgQ7dU7_BHCw5EQqPAWTtqsZarBBXUkKzZDXycikoAdaPEPhtUCly2AmK9g">
+      <h3> pants for Men</h3>
+      <p>GRECIILOOKS Lycra Track Pants for Men – Loose Fit Gym Joggers</p>
+      <p class="price">₹489</p>
+      <div class="cart-area">
+      <button class="add-cart">Add to Cart</button>
+       <i class="fa-solid fa-cart-shopping cart-icon"></i>
+    </div>
+    </div>
+
+    <div class="product-child">
+      <img src="https://campussutra.com/cdn/shop/files/CSMOVSRT7609_1_b3309dc8-5414-4cf1-b982-690b7e08d5b1.jpg?v=1730801146&width=1600">
+      <h3>Men Shirts</h3>
+      <p>Vignette-Checkered Oversized Shirt</p>
+      <p class="price">₹999</p>
+      <div class="cart-area">
+        <button class="add-cart">Add to Cart</button>
+         <i class="fa-solid fa-cart-shopping cart-icon"></i>
+      </div>
+
+   
+     
+
+    </div>
+
+    <div class="product-child">
+      <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQKv4wvyp8--So_z-5ErNP4rvHUoeLmGOooz8KlKVbJZy6TmGiM2W-A107DBlZdJqt5wmVX2jnL9dXxaN-uQNZJilkJkCAZLBIU3EKVlSxHa92biKujdftBjg&usqp=CAc">
+      <h3>Shoes for Men</h3>
+      <p>SAVAGE STUD Unisex Cricket Shoes</p>
+      <p class="price">₹1,999</p>
+       <div class="cart-area">
+      <button class="add-cart">Add to Cart</button>
+    <i class="fa-solid fa-cart-shopping cart-icon"></i>
+    </div>
+
+    </div>
+    <div class="product-child">
+      <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQDRqDCIQmQL27BdxcK4yWz798jE7tPuP9S1nhNjrtdjYEjKMp5PZvJmoi-TZL4zcl88MJXlve6IzQNDWm-LiO6mo9w1_VCdnHPzv8SotRme1YvPdG3yWYBfyI">
+      <h3>Men Accessories</h3>
+      <p>LOUIS STITCH Men's Premium VT Leather Auto Lock Buckle Belt</p>
+      <p class="price">₹1,299</p>
+      <div class="cart-area">
+        <button class="add-cart">Add to Cart</button>
+         <i class="fa-solid fa-cart-shopping cart-icon"></i>
+      </div>
+
+  </div>
+</div>
+
+<div class="category-parent">
+  <h2 class="women-title">Women's Category</h2>
+
+  <div class="product-parent">
+    <div class="product-child">
+      <img src="data:image/webp;base64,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">
+      <h3>Women Dress</h3>
+      <p>Beautiful party wear</p>
+      <p class="price">₹1,799</p>
+      <div class="cart-area">
+      <button class="add-cart">Add to Cart</button>
+       <i class="fa-solid fa-cart-shopping cart-icon"></i>
+      </div>
+
+    </div>
+
+
+     <div class="product-child">
+      <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRecka4bqIfpJ0JNmz6JBKJqYGR-LSCY8YJSfQI-qVE0T3EeWN6hDzS3VUEmXrCmLH-qRTP4PpD6c6img0fKWCiuYBg7GWGH6lQLKaooys3PklfLGIjMxHkYg&usqp=CAc">
+      <h3>Annabelle Necklace</h3>
+      <p>Annabelle beautiful necklace</p>
+      <p class="price">₹2,499</p>
+        <div class="cart-area">
+      <button class="add-cart">Add to Cart</button>
+       <i class="fa-solid fa-cart-shopping cart-icon"></i>
+       </div>
+    </div>
+
+     <div class="product-child">
+      <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT5ovjnr6VPoi0IR9V5cS3IdlPqN4adfu51dlR_oLcc4XGJk2rgEr-S2CSmGt8_ODbDiYLifoHiUGnn_EVhELnytroMQXjQAaN4HMW0P2HbkkBrKxL4UBgGXXy5orRAdZE6dLh7tA&usqp=CAc">
+      <h3>Women Jeans</h3>
+      <p>Women Light Blue Wide Leg Stretchable Style Denim Jeans </p>
+      <p class="price">₹1,655</p>
+      <div class="cart-area">
+      <button class="add-cart">Add to Cart</button>
+       <i class="fa-solid fa-cart-shopping cart-icon"></i>
+      </div>
+    </div>
+
+     <div class="product-child">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPbZ3oYTQs69K6-BJBhmus_xVQpbTEa8actQ&s">
+      <h3>Women Sandals</h3>
+      <p>Denim Safari Sandals</p>
+      <p class="price">₹899</p>
+      <div class="cart-area">
+      <button class="add-cart">Add to Cart</button>
+       <i class="fa-solid fa-cart-shopping cart-icon"></i>
+    </div>
+
+  </div>
+</div>
+    
+
+<div class="category-parent">
+  <h2 class="electronics-title">Electronics Category</h2>
+
+  <div class="product-parent">
+    <div class="product-child">
+      <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRjpDmrIBPS9ARZiJW36petLNTBVKwTwtxXRo-rC8SMvOD8d2UVfU_tg0kTfPcc6Q6UXlpP4D9uCyiAqDhypBqDoLvlBGRIeXb5t0tS1ZM3eSuK9lqDS8nqZXZiFqUeEHl5sSTtJA&usqp=CAc">
+      <h3>Headphones</h3>
+      <p>boAt 2025 Launch Rockerz 421, 40H Battery, Low Latency(40Ms),Bluetooth Headphones, Wireless Over Ear Headphone with Mic (Bold Blue)</p>
+      <p class="price">₹1,349</p>
+       <div class="cart-area">
+      <button class="add-cart">Add to Cart</button>
+       <i class="fa-solid fa-cart-shopping cart-icon"></i>
+       </div>
+    </div>
+
+    <div class="product-child">
+      <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRHdjyV590EhA0oAbkm9gkzflt6myKVD-2e7IyxcMK2zEbwXj8Y5n7gSczCXv0BZABS32gd7Npcq_GKyY6klr9ZDOThkn_iXc4eKnMD8aI06axzNdkAV2V0cw">
+      <h3>hp laptops</h3>
+      <p>HP Victus 15-fa2703TX Intel Core i5 13th Gen Gaming Laptop (16GB, 512GB SSD, Windows 11 Home, 15.6 inch 144 Hz Full HD IPS Display, 2.29 KG)</p>
+      <p class="price">₹62,990.00</p>
+       <div class="cart-area">
+      <button class="add-cart">Add to Cart</button>
+       <i class="fa-solid fa-cart-shopping cart-icon"></i>
+       </div>
+    </div>
+
+
+    <div class="product-child">
+      <img src="https://m.media-amazon.com/images/I/41PBCUZDZaL._SX342_SY445_QL70_FMwebp_.jpg">
+      <h3>iphone products</h3>
+      <p>iPhone 17 Pro Max 2 TB: 17.42 cm (6.9″) Display with Promotion, A19 Pro Chip, Pro Fusion Camera System, Center Stage Front Camera; Cosmic Orange</p>
+      <p class="price">₹2,29,900 </p>
+       <div class="cart-area">
+      <button class="add-cart">Add to Cart</button>
+       <i class="fa-solid fa-cart-shopping cart-icon"></i>
+       </div>
+    </div>
+    <div class="product-child">
+      <img src="https://m.media-amazon.com/images/I/41aD6KIGtLL._SX342_SY445_QL70_FMwebp_.jpg">
+      <h3>Apple Watch</h3>
+      <p>Apple Watch Series 11 GPS 42mm Space Grey Aluminium Case with Black Sport Band - M/L</p>
+      <p class="price">₹46,900 </p>
+      <div class="cart-area">
+      <button class="add-cart">Add to Cart</button>
+        <i class="fa-solid fa-cart-shopping cart-icon"></i>
+      </div>
+        </div>
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+<footer>
+  <h1>&copy; 2026 MyShop. All Rights Reserved.</h1>
+</footer>
+</body>
+</html>
